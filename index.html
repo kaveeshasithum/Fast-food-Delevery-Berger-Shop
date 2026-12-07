@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Delivery - Burgers & Bottled Drinks</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="#">
+                <img src="https://img.freepik.com/premium-vector/minimalist-food-delivery-logo-design-modern-simple-branding-delivery-services_838011-283.jpg"
+                    alt="Logo" width="60" height="50" class="rounded">
+                <h1>Fast Food Delivery</h1>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#featured-section">Specials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#burger-section">Burgers (18)</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#drinks-section">Bottled Drinks (6)</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-manage" href="addcus.html">
+                            <i class="bi bi-person-plus-fill"></i> Add Customer
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-manage" href="manage.html">
+                            <i class="bi bi-gear-fill"></i> Manage Menu
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-cart position-relative" href="#bill-section">
+                            <i class="bi bi-receipt"></i> Bill
+                            <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill">
+                                0
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <div class="hero-banner">
+        <div class="container">
+            <h2 class="display-5 fw-bold">GrillMaster Burgers</h2>
+            <p class="lead mb-4">Freshly grilled burgers paired with ice-cold soft drinks delivered fast to your door.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <input type="text" id="searchInput" class="form-control form-control-lg search-box"
+                        placeholder="Search for a burger or drink bottle...">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <div class="container-fluid px-4 px-lg-5 my-5">
+        <div class="row g-4 align-items-start">
+
+            <!-- ================= LEFT SIDE: MENU ================= -->
+            <div class="col-lg-8">
+
+                <!-- FEATURED SECTION -->
+                <div id="featured-section" class="mb-5">
+                    <div class="mb-4">
+                        <h2 class="section-title">Customer Favorites</h2>
+                        <p class="subtitle mt-2">Signature burgers & chilled combo favorites</p>
+                    </div>
+
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col food-item" data-id="BR001" data-name="classic beef burger" data-desc="juicy grilled beef patty with fresh lettuce, tomatoes, and house sauce.">
+                            <div class="card text-bg-dark overlay-card h-100">
+                                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop&q=60"
+                                    class="card-img overlay-img" alt="Classic Beef Burger">
+                                <div class="card-img-overlay d-flex flex-column justify-content-end">
+                                    <h5 class="card-title">Classic Beef Burger</h5>
+                                    <p class="card-text">Juicy grilled beef patty with fresh lettuce, tomatoes, and house sauce.</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-2">
+                                        <span class="price" id="featured-price-BR001">Price: Rs. 1100</span>
+                                        <button type="button" class="btn btn-sm btn-order w-auto px-3"
+                                            onclick="addToCartById('BR001')">Order Now</button>
+                                    </div>
+                                    <p class="card-text mt-2 mb-0"><small class="text-light-red">Freshly grilled to order</small></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col food-item" data-id="BR004" data-name="bbq bacon burger" data-desc="smoky barbecue sauce, crispy bacon strips, onion rings, and melted cheese.">
+                            <div class="card text-bg-dark overlay-card h-100">
+                                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=800&auto=format&fit=crop&q=60"
+                                    class="card-img overlay-img" alt="BBQ Bacon Burger">
+                                <div class="card-img-overlay d-flex flex-column justify-content-end">
+                                    <h5 class="card-title">BBQ Bacon Burger</h5>
+                                    <p class="card-text">Smoky barbecue sauce, crispy bacon strips, onion rings, and melted cheese.</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-2">
+                                        <span class="price" id="featured-price-BR004">Price: Rs. 1650</span>
+                                        <button type="button" class="btn btn-sm btn-order w-auto px-3"
+                                            onclick="addToCartById('BR004')">Order Now</button>
+                                    </div>
+                                    <p class="card-text mt-2 mb-0"><small class="text-light-red">Customer favorite</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-5 divider-line">
+
+                <!-- BURGER SECTION (MORPH GRID) -->
+                <div id="burger-section">
+                    <div class="mb-4">
+                        <h2 class="section-title">Our Delicious Burgers</h2>
+                        <p class="subtitle mt-2" id="burger-count-text">
+                            Choose from our delicious burgers
+                        </p>
+                    </div>
+
+                    <div id="burger-list" class="morph-grid"></div>
+                </div>
+
+                <hr class="my-5 divider-line">
+
+                <!-- BOTTLED DRINKS SECTION (MORPH GRID) -->
+                <div id="drinks-section">
+                    <div class="mb-4">
+                        <h2 class="section-title drinks-title">
+                            Chilled Soft Drink Bottles
+                        </h2>
+                        <p class="subtitle mt-2" id="bottle-count-text">
+                            Choose from our ice-cold bottled drinks
+                        </p>
+                    </div>
+
+                    <div id="drinks-list" class="morph-grid"></div>
+                </div>
+
+            </div>
+            <!-- END LEFT SIDE MENU -->
+
+            <!-- ================= RIGHT SIDE: BILL ================= -->
+            <div class="col-lg-4" id="bill-section">
+                <div class="bill-panel p-4 sticky-bill">
+
+                    <div class="bill-header d-flex justify-content-between align-items-center mb-3">
+                        <h4 class="section-title mb-0">
+                            <i class="bi bi-receipt-cutoff me-2"></i>Your Order Bill
+                        </h4>
+                        <span class="badge bg-danger rounded-pill" id="bill-items-badge">0 Items</span>
+                    </div>
+
+                    <div class="bill-body">
+                        <!-- CART ITEMS -->
+                        <div id="cart-items" class="bill-items-list"></div>
+
+                        <!-- CUSTOMER DETAILS FORM -->
+                        <div class="customer-details-box pt-3 mt-3 border-top border-secondary-subtle">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h6 class="fw-bold mb-0">
+                                    <i class="bi bi-person-lines-fill me-1"></i>Customer Details
+                                </h6>
+                                <a href="addcus.html" class="small text-danger text-decoration-none fw-semibold">+ New Customer</a>
+                            </div>
+
+                            <div class="mb-2">
+                                <label for="customerId" class="form-label small mb-1">Customer ID (Type to auto-fill)</label>
+                                <input type="text" id="customerId" class="form-control form-control-sm custom-input"
+                                    placeholder="e.g. CUS001" oninput="handleCustomerIdInput()">
+                                <small id="customerStatusText" class="text-info d-block mt-1"></small>
+                            </div>
+
+                            <div class="mb-2">
+                                <label for="customerName" class="form-label small mb-1">Full Name</label>
+                                <input type="text" id="customerName" class="form-control form-control-sm custom-input" placeholder="Enter your name">
+                            </div>
+
+                            <div class="mb-2">
+                                <label for="customerPhone" class="form-label small mb-1">Phone Number</label>
+                                <input type="tel" id="customerPhone" class="form-control form-control-sm custom-input" placeholder="e.g. 0771234567">
+                            </div>
+
+                            <div class="mb-2">
+                                <label for="customerAddress" class="form-label small mb-1">Delivery Address</label>
+                                <textarea id="customerAddress" rows="2" class="form-control form-control-sm custom-input" placeholder="Enter delivery address"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- BILL SUMMARY -->
+                        <div class="bill-summary pt-3 mt-3">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Subtotal:</span>
+                                <span id="cart-subtotal">Rs. 0</span>
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-2 text-success fw-semibold" id="discount-row" style="display: none !important;">
+                                <span id="discount-label">Discount (25%):</span>
+                                <span id="cart-discount">- Rs. 0</span>
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Delivery Fee:</span>
+                                <span id="delivery-fee">Rs. 0</span>
+                            </div>
+
+                            <hr class="divider-line my-2">
+
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="mb-0 fw-bold">Total Bill:</h5>
+                                <h4 class="price mb-0" id="cart-total">Rs. 0</h4>
+                            </div>
+
+                            <div class="d-flex gap-2">
+                                <button type="button" class="btn btn-clear w-50" onclick="clearCart()">Clear Bill</button>
+                                <button type="button" class="btn btn-order w-100" onclick="checkout()">Place Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <!-- END RIGHT SIDE BILL -->
+
+        </div>
+    </div>
+
+    <footer class="footer py-4 mt-5">
+        <div class="container text-center">
+            <h5 class="mb-2">Fast Food Delivery</h5>
+            <p class="mb-1">216/3 Avissawella Road Colombo</p>
+            <small>&copy; Hotline-0717577096</small>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="orderToast" class="toast align-items-center border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body" id="toast-message">Added to bill!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>

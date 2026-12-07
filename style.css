@@ -1,0 +1,619 @@
+:root {
+    --bg-dark: #0d0d0d;
+    --bg-card: #181818;
+    --accent-red: #dc2626;
+    --light-red: #ff6b6b;
+    --text-light: #f8f9fa;
+    --text-muted: #b5b5b5;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: #121212 !important;
+    border-bottom: 2px solid var(--accent-red);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-brand h1 {
+    font-size: 1.5rem;
+    margin: 0;
+    color: var(--light-red);
+    font-weight: 700;
+}
+
+.nav-link {
+    color: var(--text-light) !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--light-red) !important;
+}
+
+.btn-manage {
+    background-color: #242424;
+    color: var(--text-light);
+    border: 1.5px solid var(--light-red);
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.btn-manage:hover {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+    color: #ffffff;
+}
+
+.btn-cart {
+    background-color: var(--accent-red);
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.btn-cart:hover {
+    background-color: #b91c1c;
+    color: #fff;
+}
+
+.btn-cart .badge {
+    background-color: var(--light-red) !important;
+    color: #111111;
+    font-weight: 700;
+}
+
+.hero-banner {
+    background: linear-gradient(rgba(13, 13, 13, 0.72), rgba(13, 13, 13, 0.85)),
+                url('https://images.unsplash.com/photo-1550547660-d9450f859349?w=1200&auto=format&fit=crop&q=60') center/cover no-repeat;
+    padding: 80px 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--accent-red);
+}
+
+.badge-hot {
+    background-color: var(--accent-red);
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.section-title {
+    color: var(--light-red);
+    font-weight: 700;
+}
+
+.drinks-title {
+    color: var(--light-red);
+}
+
+.subtitle {
+    color: var(--text-muted);
+}
+
+.card {
+    background-color: var(--bg-card);
+    color: var(--text-light);
+    border: 1px solid #2b2b2b;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--light-red);
+    box-shadow: 0 10px 24px rgba(220, 38, 38, 0.22);
+}
+
+.overlay-card {
+    min-height: 260px;
+}
+
+.overlay-img {
+    height: 260px;
+    object-fit: cover;
+    filter: brightness(0.55);
+}
+
+.text-light-red {
+    color: var(--light-red);
+}
+
+.food-img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.price {
+    color: var(--light-red);
+    font-weight: 700;
+}
+
+.card-text {
+    color: #d4d4d4;
+    font-size: 0.92rem;
+}
+
+.card-meta {
+    color: var(--text-muted) !important;
+}
+
+.btn-order {
+    background-color: var(--accent-red);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    width: 100%;
+    padding: 8px 14px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-order:hover {
+    background-color: #b91c1c;
+    color: #fff;
+}
+
+.btn-drink {
+    background-color: var(--light-red);
+    color: #111111;
+    font-weight: 700;
+}
+
+.btn-drink:hover {
+    background-color: var(--accent-red);
+    color: #ffffff;
+}
+
+.bill-panel {
+    background-color: var(--bg-card);
+    border: 1px solid #2e2e2e;
+    border-top: 4px solid var(--accent-red);
+    border-radius: 12px;
+}
+
+.sticky-bill {
+    position: sticky;
+    top: 88px;
+}
+
+@media (max-width: 991px) {
+    .sticky-bill {
+        position: static;
+    }
+}
+
+.bill-summary {
+    border-top: 1px solid #2f2f2f;
+}
+
+.divider-line {
+    border-color: #343434;
+}
+
+.empty-bill-msg {
+    color: var(--text-muted);
+}
+
+#cart-items .list-group-item {
+    background-color: #141414;
+    color: var(--text-light);
+    border-color: #2a2a2a;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+#cart-items .list-group-item .text-muted {
+    color: #c2c2c2 !important;
+}
+
+.btn-clear {
+    background-color: transparent;
+    color: var(--light-red);
+    border: 1px solid var(--light-red);
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.btn-clear:hover {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+    color: #ffffff;
+}
+
+.manager-box {
+    background-color: var(--bg-card);
+    border: 1px solid #2e2e2e;
+    border-top: 4px solid var(--accent-red);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.update-row {
+    border-top: 1px solid #2e2e2e;
+}
+
+.custom-input {
+    background-color: #121212;
+    color: var(--text-light);
+    border: 1px solid #383838;
+    border-radius: 8px;
+}
+
+.custom-input:focus {
+    background-color: #121212;
+    color: var(--text-light);
+    border-color: var(--light-red);
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 107, 0.2);
+}
+
+.custom-input::placeholder {
+    color: #9a9a9a;
+}
+
+.custom-search-icon {
+    background-color: #181818;
+    color: var(--light-red);
+    border: 1px solid #383838;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+}
+
+.btn-update {
+    font-weight: 700;
+    background-color: var(--light-red);
+    color: #111111;
+    border: 1.5px solid var(--light-red);
+    border-radius: 8px;
+    padding: 8px 10px;
+    transition: all 0.2s ease;
+}
+
+.btn-update:hover {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.btn-delete {
+    font-weight: 700;
+    background-color: var(--accent-red);
+    color: #ffffff;
+    border: 1.5px solid var(--accent-red);
+    border-radius: 8px;
+    padding: 8px 10px;
+    transition: all 0.2s ease;
+}
+
+.btn-delete:hover {
+    background-color: #991b1b;
+    border-color: #991b1b;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.custom-table th {
+    color: var(--light-red);
+    border-color: #2f2f2f;
+}
+
+.custom-table td {
+    border-color: #252525;
+}
+
+.footer {
+    background-color: #121212;
+    border-top: 2px solid var(--accent-red);
+    color: var(--text-muted);
+}
+
+.toast {
+    background-color: #1c1c1c;
+    color: var(--text-light);
+    border-left: 4px solid var(--accent-red) !important;
+}
+
+/* ================= PRODUCT MORPH CARDS ================= */
+.morph-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.morph-card {
+    position: relative;
+    background: radial-gradient(circle at 80% 30%, rgba(220, 38, 38, 0.22), #141414 68%);
+    border: 1px solid #2e2e2e;
+    border-radius: 22px;
+    padding: 20px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+    min-height: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.morph-card:hover {
+    border-color: var(--light-red);
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(220, 38, 38, 0.25);
+}
+
+.morph-card.bottle-theme {
+    background: radial-gradient(circle at 80% 30%, rgba(255, 107, 107, 0.2), #141414 68%);
+}
+
+.morph-card.expanded {
+    grid-column: 1 / -1;
+    cursor: default;
+    padding: 28px 32px;
+    border-color: var(--accent-red);
+    box-shadow: 0 20px 50px rgba(220, 38, 38, 0.32);
+    transform: none;
+}
+
+.morph-collapsed-view {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.morph-card.expanded .morph-collapsed-view {
+    display: none;
+}
+
+.morph-thumb {
+    width: 135px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6);
+    transition: transform 0.35s ease;
+}
+
+.morph-card:hover .morph-thumb {
+    transform: scale(1.06) rotate(-2deg);
+}
+
+.tap-hint {
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.morph-expanded-view {
+    display: none;
+    animation: morphFadeIn 0.4s ease forwards;
+}
+
+.morph-card.expanded .morph-expanded-view {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .morph-card.expanded .morph-expanded-view {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@keyframes morphFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.morph-close-btn {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid #383838;
+    color: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+    z-index: 5;
+}
+
+.morph-close-btn:hover {
+    background: var(--accent-red);
+    border-color: var(--accent-red);
+}
+
+.morph-tag {
+    font-size: 0.75rem;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--light-red);
+    font-weight: 700;
+}
+
+.morph-title {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 4px 0 8px;
+}
+
+.morph-desc {
+    color: #c9c9c9;
+    font-size: 0.92rem;
+    margin-bottom: 16px;
+    max-width: 480px;
+}
+
+.morph-variants {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .morph-variants,
+    .morph-controls-row {
+        justify-content: center;
+    }
+}
+
+.variant-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #1e1e1e;
+    border: 1px solid #3a3a3a;
+    color: #d4d4d4;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.variant-pill .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.variant-pill.active {
+    background: rgba(220, 38, 38, 0.22);
+    border-color: var(--light-red);
+    color: #fff;
+    box-shadow: 0 0 12px rgba(220, 38, 38, 0.35);
+}
+
+.morph-controls-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.morph-qty-box {
+    display: inline-flex;
+    align-items: center;
+    background: #1b1b1b;
+    border: 1px solid #383838;
+    border-radius: 12px;
+    padding: 4px 8px;
+    gap: 12px;
+}
+
+.morph-qty-btn {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.morph-qty-btn:hover {
+    background: var(--accent-red);
+}
+
+.morph-price-display {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.morph-footer-meta {
+    margin-top: 16px;
+    font-size: 0.72rem;
+    letter-spacing: 1.4px;
+    color: #8f8f8f;
+    text-transform: uppercase;
+}
+
+.morph-visual-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.morph-hero-img {
+    width: 210px;
+    height: 195px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.75);
+    transition: transform 0.4s ease, filter 0.3s ease;
+}
+
+.morph-card.expanded:hover .morph-hero-img {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.btn-morph-cart {
+    background: #ffffff;
+    color: #111111;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 24px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    transition: all 0.25s ease;
+}
+
+.btn-morph-cart:hover {
+    background: var(--light-red);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-morph-cart.added-state {
+    background: #16a34a !important;
+    color: #ffffff !important;
+}
